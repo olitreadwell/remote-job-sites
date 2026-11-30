@@ -1,7 +1,7 @@
 name: remote1stjobs.com
 url: https://www.remote1stjobs.com/
 status: live
-category: company-careers
-apply_type: unknown
+category: job-board
+apply_type: quick
 source: [awesome-job-boards]
-checked: '2026-09-02'
+checked: '2026-11-30'
