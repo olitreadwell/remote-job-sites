@@ -1,6 +1,6 @@
 # Directory
 
-Generated 2026-11-16 by `scripts/build.py`. Edit `data/entries/*.yaml`, not this file.
+Generated 2026-11-30 by `scripts/build.py`. Edit `data/entries/*.yaml`, not this file.
 
 **2321 entries**: 2026 live, 56 bot-blocked, 239 dead.
 
@@ -38,6 +38,7 @@ Generated 2026-11-16 by `scripts/build.py`. Edit `data/entries/*.yaml`, not this
 - [ratracerebellion.com](https://ratracerebellion.com/)
 - [reed.co.uk](https://www.reed.co.uk/) (tags: uk)
 - [remote.io](https://remote.io/)
+- [remote1stjobs.com](https://www.remote1stjobs.com/)
 - [remote4me.com](https://remote4me.com/)
 - [remotefrontendjobs.com](https://www.remotefrontendjobs.com/)
 - [remotehub.io](https://remotehub.io/)
@@ -1538,7 +1539,6 @@ Generated 2026-11-16 by `scripts/build.py`. Edit `data/entries/*.yaml`, not this
 - [remote-developer-jobs.com](https://www.remote-developer-jobs.com/)
 - [remote.com](https://remote.com/)
 - [remote100k.com](https://remote100k.com/)
-- [remote1stjobs.com](https://www.remote1stjobs.com/)
 - [remote3.co](https://remote3.co)
 - [remotebackendjobs.com](https://www.remotebackendjobs.com/)
 - [remotecorgi.com](https://www.remotecorgi.com/)
